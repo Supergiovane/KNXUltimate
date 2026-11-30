@@ -1,5 +1,7 @@
 # Changelog
 
+## [6.4.4](https://github.com/Supergiovane/KNXUltimate/compare/v6.4.3...v6.4.4) (2026-11-30)
+
 ## [6.4.3](https://github.com/Supergiovane/KNXUltimate/compare/v6.4.2...v6.4.3) (2026-11-27)
 
 ### Documentation
