@@ -23,6 +23,7 @@ This is the official engine of Node-Red's node [node-red-contrib-knx-ultimate](h
 [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
 [![Youtube][youtube-image]][youtube-url]
 [![Website](https://img.shields.io/badge/Website-maxsupervibe.com-0d4c70)](https://www.maxsupervibe.com)
+[![AI agents ready](https://img.shields.io/badge/AI%20agents-AGENTS.md-8a2be2)](AGENTS.md)
 
 
 
@@ -71,6 +72,12 @@ The full documentation is on **[maxsupervibe.com](https://www.maxsupervibe.com/d
 </p>
 
 Release notes: [CHANGELOG.md](CHANGELOG.md)
+
+## 🤖 Using it with AI coding agents
+
+This package is ready for AI assistants (Claude Code, Copilot, Cursor and the like). It ships an [AGENTS.md](AGENTS.md): a compact guide written for agents, with the connection modes, the client lifecycle, the exact value format of each common datapoint, and the mistakes agents usually make. It's included in the npm package, so an agent working on your project finds it in `node_modules/knxultimate/AGENTS.md` without going online.
+
+AGENTS.md is checked before every release and its datapoint examples are covered by tests, so it stays in step with the code.
 
 [license-image]: https://img.shields.io/badge/license-MIT-blue.svg
 [license-url]: https://github.com/Supergiovane/KNXUltimate/blob/master/LICENSE
