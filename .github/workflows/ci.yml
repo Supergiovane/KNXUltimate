@@ -27,6 +27,10 @@ jobs:
     
     - name: Build
       run: npm run build
+
+    - name: AGENTS.md up to date
+      if: matrix.node-version == '20.x'
+      run: npm run agents:check
     
     - name: Lint
       if: matrix.node-version == '20.x'
