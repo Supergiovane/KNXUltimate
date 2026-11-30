@@ -66,7 +66,7 @@ await client.Disconnect() // async; stops autoReconnect
 - Outcome: TunnelUDP/TunnelTCP resolve on positive `L_Data.con`, reject with `ConfirmationError` (negative con) or `RequestTimeoutError` (no con in 3 s). Multicast and SerialFT12 resolve when the frame is sent — routing has no acknowledgement, so success ≠ received.
 - Telegrams are queued and paced (`KNXQueueSendIntervalMilliseconds`, default ~25 ms, don't go below 20). Don't add your own throttling on top.
 - `read()` does **not** return the value. Listen for the `indication` with `isGroupResponse` on that GA, with a timeout.
-- `respond()` takes the same JS value + DPT as `write()` (the `data: Buffer` type in the declaration is misleading; the value is encoded with the DPT).
+- `respond()` takes the same JS value + DPT as `write()`; use `respondRaw()` for a raw Buffer.
 - Distinguish errors by `error.name` (`ConfirmationError`, `RequestTimeoutError`, `InvalidValueError`, …).
 
 ## Datapoint values (verified against the encoder)
@@ -146,7 +146,7 @@ This file is checked before every release: `npm run agents:check` fails when the
 options=f34596eefaff
 secureConfig=7e0ad4366e23
 events=a28ac3220f0d
-methods=1e3230baf3e3
+methods=56fcec7864dc
 entryPoint=41c8f2a5c89c
 dptlib=a88b261472c3
 -->

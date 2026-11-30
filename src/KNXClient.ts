@@ -1879,7 +1879,7 @@ export default class KNXClient extends TypedEventEmitter<KNXClientEventCallbacks
 	 */
 	respond(
 		dstAddress: KNXAddress | string,
-		data: Buffer,
+		data: any,
 		dptid: string | number,
 	): Promise<void> {
 		return this.trackOutcome(() =>
@@ -1889,7 +1889,7 @@ export default class KNXClient extends TypedEventEmitter<KNXClientEventCallbacks
 
 	private queueRespond(
 		dstAddress: KNXAddress | string,
-		data: Buffer,
+		data: any,
 		dptid: string | number,
 	): void {
 		if (this._connectionState !== ConncetionState.CONNECTED)
