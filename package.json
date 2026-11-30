@@ -12,7 +12,9 @@
     "CHANGELOG.md",
     "DEVELOPMENT.md",
     "LICENSE",
-    "README.md"
+    "README.md",
+    "AGENTS.md",
+    "docs/documentation.md"
   ],
   "engines": {
     "node": ">=18.0.0"
@@ -34,6 +36,8 @@
     "example:respondRaw": "node -r esbuild-register -e \"require('./examples/respondRaw.ts')\"",
     "example:bridge:noderedmsg": "node -r esbuild-register -e \"require('./examples/bridgeTunnelToNodeRedMsg.ts')\"",
     "realsamples": "node scripts/realsamples.js",
+    "agents:check": "node scripts/checkAgentsDoc.js",
+    "agents:update": "node scripts/checkAgentsDoc.js --update",
     "lint": "eslint --ext .ts .",
     "lint-fix": "eslint --fix --ext .ts .",
     "test": "node -r ./test/setupForceColor -r esbuild-register --test --test-reporter tap test/unit/*.test.ts test/secure/*.test.ts",
