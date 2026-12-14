@@ -1,0 +1,64 @@
+name: Bug report
+description: Report a problem with the knxultimate library
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hi, and thanks for taking the time to report a problem.
+        Many reports are about bugs that a newer release has already fixed: please check the [latest version on npm](https://www.npmjs.com/package/knxultimate) and the [CHANGELOG](https://github.com/Supergiovane/KNXUltimate/blob/main/CHANGELOG.md) first.
+  - type: checkboxes
+    id: latest-version
+    attributes:
+      label: Latest version
+      options:
+        - label: I have reproduced the problem with the latest version of knxultimate published on npm.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: knxultimate version
+      description: Run `npm ls knxultimate` in your project.
+      placeholder: e.g. 6.4.4
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Connection type
+      options:
+        - TunnelUDP
+        - TunnelTCP
+        - TunnelTCP with KNX/IP Secure
+        - Multicast (routing)
+        - Multicast with KNX/IP Secure
+        - Serial (FT1.2 / KBerry)
+        - Other / not relevant
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Node.js version, operating system, and the KNX/IP interface or router (brand and model).
+      placeholder: e.g. Node 22, Debian 12, Weinzierl KNX IP Interface 731
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happens
+      description: A clear description of the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: The client options (without passwords or keys) and the steps or code that trigger the problem.
+      render: ts
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: "Debug log of the connection (`loglevel: 'debug'`), with passwords and keys removed."
+      render: text
