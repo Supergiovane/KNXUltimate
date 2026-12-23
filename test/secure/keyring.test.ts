@@ -13,7 +13,7 @@ import path from 'path'
 import { Keyring } from '../../src/secure/keyring'
 import signKeyringXml from './signKeyring'
 
-// Keyring exported by ETS 6.3.1, password "passwordprogetto"
+// Keyring exported by ETS 6.4.1, password "passwordprogetto"
 const ETS_KEYRINGS = [
 	path.join(__dirname, '..', '..', 'documents', 'Secure Test.knxkeys'),
 ]
